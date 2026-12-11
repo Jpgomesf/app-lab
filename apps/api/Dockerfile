@@ -7,7 +7,7 @@
 # Re-resolve with:
 #   docker buildx imagetools inspect python:3.14-slim --format '{{.Manifest.Digest}}'
 # Renovate's dockerfile manager keeps it current.
-ARG PYTHON_IMAGE=python:3.14-slim@sha256:cad9a2c871761c413caa6fdd6441c783451e740a48aaeba60ae62a8b53525ef6
+ARG PYTHON_IMAGE=python:3.14-slim@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
 
 # --------------------------------------------------------------------------
 # builder: resolve dependencies from uv.lock into a self-contained venv
